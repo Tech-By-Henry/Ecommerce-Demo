@@ -1,0 +1,17 @@
+<svg width="800" height="640" viewBox="0 0 800 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="640" rx="48" fill="url(#bg)"/>
+  <path d="M292 170H508L470 468C466 507 434 538 395 538C356 538 324 507 320 468L292 170Z" fill="#C28A56"/>
+  <path d="M318 196H482L455 458C452 489 426 514 394 514C362 514 336 489 333 458L318 196Z" fill="#E8D3C1"/>
+  <path d="M336 292H462" stroke="#B06B3C" stroke-width="18" stroke-linecap="round"/>
+  <path d="M332 360H458" stroke="#B06B3C" stroke-width="18" stroke-linecap="round"/>
+  <path d="M350 170L386 104" stroke="#FFF7EF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M418 170L454 104" stroke="#FFF7EF" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="399" cy="166" rx="112" ry="34" fill="#FFF8F2"/>
+  <text x="56" y="88" fill="#75422C" font-family="Verdana, sans-serif" font-size="36" font-weight="700">Iced Caramel Latte</text>
+  <defs>
+    <linearGradient id="bg" x1="61" y1="34" x2="748" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7EF"/>
+      <stop offset="1" stop-color="#D8C2AE"/>
+    </linearGradient>
+  </defs>
+</svg>

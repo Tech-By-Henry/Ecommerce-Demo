@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-display: "Avenir Next", "Plus Jakarta Sans", "Segoe UI", sans-serif;
+
+  --color-brand-50: #fff7ef;
+  --color-brand-100: #ffeddc;
+  --color-brand-200: #ffd7af;
+  --color-brand-300: #ffb974;
+  --color-brand-400: #ff9440;
+  --color-brand-500: #f16b16;
+  --color-brand-600: #d8530b;
+  --color-brand-700: #b3410b;
+  --color-brand-800: #8f3410;
+  --color-brand-900: #742d12;
+
+  --color-cocoa-50: #f8f1ed;
+  --color-cocoa-100: #efe0d7;
+  --color-cocoa-200: #dfc1ad;
+  --color-cocoa-300: #c9987b;
+  --color-cocoa-400: #ae7050;
+  --color-cocoa-500: #92563a;
+  --color-cocoa-600: #75422c;
+  --color-cocoa-700: #5d3423;
+  --color-cocoa-800: #402215;
+  --color-cocoa-900: #2c160d;
+  --color-cocoa-950: #180b05;
+
+  --color-olive-100: #edf2df;
+  --color-olive-200: #d8e3bc;
+  --color-olive-500: #7a8e33;
+  --color-olive-700: #53611d;
+
+  --color-cream-50: #fffdf8;
+  --color-cream-100: #fff8ef;
+  --color-cream-200: #fdf0dc;
+
+  --color-ink-700: #4f3c31;
+  --color-ink-900: #2a1d15;
+}
+
+@layer base {
+  * {
+    @apply border-transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-[linear-gradient(180deg,#fffaf4_0%,#fffdf9_38%,#fff8f0_100%)] text-ink-900 antialiased;
+    background-attachment: fixed;
+    font-size: 17px;
+    line-height: 1.58;
+    letter-spacing: 0.015em;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at top left, rgba(241, 107, 22, 0.12), transparent 30%),
+      radial-gradient(circle at 85% 15%, rgba(122, 142, 51, 0.1), transparent 24%),
+      linear-gradient(135deg, rgba(255, 255, 255, 0.58), rgba(255, 255, 255, 0));
+    z-index: -1;
+  }
+
+  a {
+    @apply transition-colors duration-200;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  input:focus-visible,
+  select:focus-visible,
+  button:focus-visible,
+  a:focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-400;
+  }
+
+  ::selection {
+    @apply bg-brand-200 text-cocoa-900;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    letter-spacing: -0.03em;
+  }
+}

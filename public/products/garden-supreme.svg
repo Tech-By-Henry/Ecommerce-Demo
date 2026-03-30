@@ -1,0 +1,23 @@
+<svg width="800" height="640" viewBox="0 0 800 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="640" rx="48" fill="url(#bg)"/>
+  <circle cx="400" cy="320" r="220" fill="#E6B973"/>
+  <circle cx="400" cy="320" r="192" fill="#F7D9AE"/>
+  <circle cx="400" cy="320" r="170" fill="#D65D1F"/>
+  <ellipse cx="330" cy="252" rx="32" ry="18" fill="#7A8E33"/>
+  <ellipse cx="468" cy="248" rx="34" ry="20" fill="#7A8E33"/>
+  <ellipse cx="514" cy="354" rx="28" ry="18" fill="#7A8E33"/>
+  <circle cx="360" cy="370" r="26" fill="#E7D8C8"/>
+  <circle cx="436" cy="388" r="24" fill="#E7D8C8"/>
+  <path d="M283 342C297 314 329 314 345 339C325 357 301 356 283 342Z" fill="#FFD475"/>
+  <path d="M458 434C479 412 507 422 511 447C489 458 469 454 458 434Z" fill="#FFD475"/>
+  <circle cx="514" cy="280" r="14" fill="#2C160D"/>
+  <circle cx="302" cy="402" r="14" fill="#2C160D"/>
+  <circle cx="418" cy="258" r="14" fill="#2C160D"/>
+  <text x="56" y="88" fill="#53611D" font-family="Verdana, sans-serif" font-size="36" font-weight="700">Garden Supreme</text>
+  <defs>
+    <linearGradient id="bg" x1="78" y1="52" x2="724" y2="592" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F8EB"/>
+      <stop offset="1" stop-color="#D8E3BC"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,18 @@
+<svg width="800" height="640" viewBox="0 0 800 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="640" rx="48" fill="url(#bg)"/>
+  <path d="M302 170H498L470 474C465 510 435 538 398 538C361 538 331 510 326 474L302 170Z" fill="#CBE0A0"/>
+  <path d="M324 198H476L455 460C451 489 427 512 398 512C369 512 345 489 341 460L324 198Z" fill="#ECF6D8"/>
+  <circle cx="354" cy="286" r="44" fill="#FFD46B"/>
+  <circle cx="444" cy="350" r="40" fill="#FFD46B"/>
+  <path d="M312 378C344 356 381 359 409 380" stroke="#7A8E33" stroke-width="18" stroke-linecap="round"/>
+  <path d="M418 256C445 236 476 239 496 260" stroke="#7A8E33" stroke-width="18" stroke-linecap="round"/>
+  <path d="M348 170L381 109" stroke="#FFF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M416 170L449 109" stroke="#FFF" stroke-width="12" stroke-linecap="round"/>
+  <text x="56" y="88" fill="#53611D" font-family="Verdana, sans-serif" font-size="36" font-weight="700">Citrus Mint Cooler</text>
+  <defs>
+    <linearGradient id="bg" x1="800" y1="0" x2="0" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF8EA"/>
+      <stop offset="1" stop-color="#FFF0D8"/>
+    </linearGradient>
+  </defs>
+</svg>

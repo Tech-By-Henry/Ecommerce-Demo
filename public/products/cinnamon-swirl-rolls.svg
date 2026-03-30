@@ -1,0 +1,17 @@
+<svg width="800" height="640" viewBox="0 0 800 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="640" rx="48" fill="url(#bg)"/>
+  <circle cx="294" cy="296" r="92" fill="#E4B16C"/>
+  <circle cx="294" cy="296" r="70" fill="#F6D29B"/>
+  <path d="M250 300C250 270 276 250 302 250C331 250 352 270 352 296C352 325 331 345 306 345C289 345 274 333 274 319C274 307 282 297 294 297C307 297 313 305 313 314" stroke="#8F3410" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="500" cy="354" r="118" fill="#D9A15E"/>
+  <circle cx="500" cy="354" r="92" fill="#F3C98C"/>
+  <path d="M438 356C438 320 471 293 506 293C544 293 573 320 573 354C573 392 545 420 511 420C487 420 467 404 467 386C467 371 478 360 492 360C507 360 516 370 516 382" stroke="#7D3718" stroke-width="18" stroke-linecap="round"/>
+  <path d="M226 228C340 170 573 169 610 264" stroke="#FFF1DC" stroke-width="18" stroke-linecap="round"/>
+  <text x="56" y="88" fill="#8F3410" font-family="Verdana, sans-serif" font-size="36" font-weight="700">Cinnamon Swirl Rolls</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF5E6"/>
+      <stop offset="1" stop-color="#EFD3B1"/>
+    </linearGradient>
+  </defs>
+</svg>

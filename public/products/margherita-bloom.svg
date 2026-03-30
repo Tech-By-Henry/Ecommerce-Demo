@@ -1,0 +1,20 @@
+<svg width="800" height="640" viewBox="0 0 800 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="640" rx="48" fill="url(#bg)"/>
+  <circle cx="400" cy="320" r="220" fill="#F3B774"/>
+  <circle cx="400" cy="320" r="194" fill="#F7D4A6"/>
+  <circle cx="400" cy="320" r="172" fill="#D9531E"/>
+  <circle cx="330" cy="250" r="32" fill="#FFF5E8"/>
+  <circle cx="462" cy="270" r="38" fill="#FFF5E8"/>
+  <circle cx="360" cy="380" r="34" fill="#FFF5E8"/>
+  <circle cx="488" cy="392" r="30" fill="#FFF5E8"/>
+  <path d="M285 315C302 288 336 292 345 319C322 333 298 331 285 315Z" fill="#6D8A2E"/>
+  <path d="M445 204C466 194 487 214 478 236C457 237 444 224 445 204Z" fill="#6D8A2E"/>
+  <path d="M520 328C540 313 566 328 560 352C539 359 519 348 520 328Z" fill="#6D8A2E"/>
+  <text x="56" y="88" fill="#8F3410" font-family="Verdana, sans-serif" font-size="36" font-weight="700">Margherita Bloom</text>
+  <defs>
+    <linearGradient id="bg" x1="84" y1="42" x2="718" y2="602" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF5E6"/>
+      <stop offset="1" stop-color="#FFD6A4"/>
+    </linearGradient>
+  </defs>
+</svg>

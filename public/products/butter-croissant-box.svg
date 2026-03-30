@@ -1,0 +1,14 @@
+<svg width="800" height="640" viewBox="0 0 800 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="640" rx="48" fill="url(#bg)"/>
+  <path d="M210 360C210 256 310 186 408 206C497 224 568 292 592 392C523 457 363 494 238 435C219 411 210 389 210 360Z" fill="#D6A05E"/>
+  <path d="M247 347C247 279 320 230 402 244C468 255 527 303 545 372C495 414 379 441 282 401C258 386 247 369 247 347Z" fill="#F2C27D"/>
+  <path d="M306 331C327 311 359 300 396 304C436 308 471 327 491 354" stroke="#C58D49" stroke-width="18" stroke-linecap="round"/>
+  <path d="M304 381C340 401 404 408 465 392" stroke="#FFF0D6" stroke-width="16" stroke-linecap="round"/>
+  <text x="56" y="88" fill="#75422C" font-family="Verdana, sans-serif" font-size="36" font-weight="700">Butter Croissant Box</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7EF"/>
+      <stop offset="1" stop-color="#EFC69B"/>
+    </linearGradient>
+  </defs>
+</svg>
